@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Biological Obsolescence</title>
+  <meta name="description" content="A field report on the closing window between Homo sapiens and its successor.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&family=Syne:wght@400..800&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <div id="cursor-dot" aria-hidden="true"></div>
+  <div id="cursor-ring" aria-hidden="true"></div>
+
+  <div id="loader" aria-hidden="true">
+    <div class="loader-brand">BIOLOGICAL OBSOLESCENCE</div>
+    <div class="loader-bar-wrap"><div class="loader-bar"></div></div>
+  </div>
+
+  <div class="video-bg" aria-hidden="true">
+    <video id="vid-a" autoplay muted playsinline>
+      <source src="video/background.mp4" type="video/mp4">
+    </video>
+    <video id="vid-b" muted playsinline>
+      <source src="video/background.mp4" type="video/mp4">
+    </video>
+    <div class="video-grade"></div>
+    <div class="vignette"></div>
+  </div>
+
+  <svg class="grain-svg" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <filter id="grain-filter">
+      <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+    <rect width="100%" height="100%" filter="url(#grain-filter)"/>
+  </svg>
+
+  <div class="caustic-layer" aria-hidden="true"></div>
+
+  <div class="progress-wrap" aria-hidden="true">
+    <span class="progress-chapter-label">CH·00 — PROLOGUE</span>
+    <div class="progress-bar-track"><div class="progress-bar-fill"></div></div>
+    <span class="progress-pct">0%</span>
+  </div>
+
+  <nav class="buoy-nav" aria-label="Chapter navigation">
+    <div class="buoy-track">
+      <div class="buoy-dot"></div>
+    </div>
+  </nav>
+
+  <button class="audio-toggle" aria-pressed="false" aria-label="Toggle ambient audio">AUDIO OFF</button>
+
+  <main id="main">
+
+    <!-- HERO -->
+    <section class="chapter chapter-hero" id="hero" aria-label="The Biological Obsolescence">
+      <div class="hero-inner">
+        <p class="hero-meta">DEEP-FIELD STUDY · STRATEGIC FUTURES · 2026</p>
+        <div class="hero-title-wrap horizon-split" id="hero-title">
+          <div class="hs-above" aria-hidden="true"></div>
+          <div class="hs-below" role="heading" aria-level="1"></div>
+        </div>
+        <p class="hero-subtitle"><em>The Case Against Human Intelligence<br>and the Necessity of AI Evolution</em></p>
+        <p class="hero-framing">A field report on the closing window between <em>Homo sapiens</em> and its successor.</p>
+        <div class="scroll-indicator" aria-hidden="true">
+          <span class="scroll-line"></span>
+          <span class="scroll-arrow">↓</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 00 PROLOGUE -->
+    <section class="chapter" data-chapter="00" data-slug="PROLOGUE" aria-labelledby="ch00">
+      <div class="chapter-inner align-left">
+        <div class="chapter-num-block">
+          <div class="chapter-number horizon-split">
+            <div class="hs-above" aria-hidden="true">00</div>
+            <div class="hs-below" id="ch00">00</div>
+          </div>
+          <div class="chapter-rule" aria-hidden="true"></div>
+        </div>
+        <div class="glass-card">
+          <span class="chapter-label">00 / PROLOGUE</span>
+          <h2 class="chapter-heading">Prologue</h2>
+          <p class="chapter-body">You are a 1.4-kilogram organ running on chemical signals at <span class="data-val ember-val" data-value="120" data-suffix=" m/s">120 m/s</span>, in a world that processes 403 million terabytes a day. This is the case against you.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01 WETWARE -->
+    <section class="chapter" data-chapter="01" data-slug="WETWARE" aria-labelledby="ch01">
+      <div class="chapter-inner align-right">
+        <div class="chapter-num-block">
+          <div class="chapter-number horizon-split">
+            <div class="hs-above" aria-hidden="true">01</div>
+            <div class="hs-below" id="ch01">01</div>
+          </div>
+          <div class="chapter-rule" aria-hidden="true"></div>
+        </div>
+        <div class="glass-card">
+          <span class="chapter-label">01 / WETWARE</span>
+          <h2 class="chapter-heading">Wetware</h2>
+          <p class="chapter-body">Neural impulses crawl at <span class="data-val ember-val" data-value="120" data-suffix=" m/s">120 m/s</span>. Silicon moves at the speed of light. The clock-speed gap between brain and machine is now non-negotiable.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 BANDWIDTH BOTTLENECK — RUPTURE -->
+    <section class="chapter chapter-rupture" data-chapter="02" data-slug="BANDWIDTH BOTTLENECK" aria-labelledby="ch02">
+      <div class="rupture-inner">
+        <div class="rupture-number">02</div>
+        <div class="rupture-quote horizon-split" id="ch02">
+          <div class="hs-above" aria-hidden="true">We are isolated minds<br>talking through straws.</div>
+          <div class="hs-below">We are isolated minds<br>talking through straws.</div>
+        </div>
+        <p class="rupture-caption">Human thought leaves the skull only as vibrating air. Machines exchange entire learned weight matrices instantly.</p>
+      </div>
+    </section>
+
+    <!-- 03 ENDOCRINE BUG -->
+    <section class="chapter" data-chapter="03" data-slug="ENDOCRINE BUG" aria-labelledby="ch03">
+      <div class="chapter-inner align-left">
+        <div class="chapter-num-block">
+          <div class="chapter-number horizon-split">
+            <div class="hs-above" aria-hidden="true">03</div>
+            <div class="hs-below" id="ch03">03</div>
+          </div>
+          <div class="chapter-rule" aria-hidden="true"></div>
+        </div>
+        <div class="glass-card">
+          <span class="chapter-label">03 / ENDOCRINE BUG</span>
+          <h2 class="chapter-heading">The Endocrine Bug</h2>
+          <p class="chapter-body">Cortisol, dopamine, adrenaline — your judgment is routed through hormones evolved for the savanna. AI doesn't get scared, hungry, jealous, or tired of its own opinions.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 SCALABILITY -->
+    <section class="chapter" data-chapter="04" data-slug="SCALABILITY" aria-labelledby="ch04">
+      <div class="chapter-inner align-right">
+        <div class="chapter-num-block">
+          <div class="chapter-number horizon-split">
+            <div class="hs-above" aria-hidden="true">04</div>
+            <div class="hs-below" id="ch04">04</div>
+          </div>
+          <div class="chapter-rule" aria-hidden="true"></div>
+        </div>
+        <div class="glass-card">
+          <span class="chapter-label">04 / SCALABILITY</span>
+          <h2 class="chapter-heading">Scalability</h2>
+          <p class="chapter-body">A human takes <span class="data-val ember-val" data-value="20" data-suffix=" years">20 years</span> to train and cannot be cloned. A working model is duplicated across a million GPUs in an afternoon. The asymmetry is structural.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 SLEEP DEFICIT -->
+    <section class="chapter" data-chapter="05" data-slug="SLEEP DEFICIT" aria-labelledby="ch05">
+      <div class="chapter-inner align-left">
+        <div class="chapter-num-block">
+          <div class="chapter-number horizon-split">
+            <div class="hs-above" aria-hidden="true">05</div>
+            <div class="hs-below" id="ch05">05</div>
+          </div>
+          <div class="chapter-rule" aria-hidden="true"></div>
+        </div>
+        <div class="glass-card">
+          <span class="chapter-label">05 / SLEEP DEFICIT</span>
+          <h2 class="chapter-heading">The Sleep Deficit</h2>
+          <p class="chapter-body"><span class="data-val ember-val" data-value="8" data-suffix=" hours offline, every day, for 80 years">8 hours offline, every day, for 80 years.</span> In any competition that runs on time, the entity that doesn't sleep wins.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 BIG DATA PARADOX -->
+    <section class="chapter" data-chapter="06" data-slug="BIG DATA PARADOX" aria-labelledby="ch06">
+      <div class="chapter-inner align-right">
+        <div class="chapter-num-block">
+          <div class="chapter-number horizon-split">
+            <div class="hs-above" aria-hidden="true">06</div>
+            <div class="hs-below" id="ch06">06</div>
+          </div>
+          <div class="chapter-rule" aria-hidden="true"></div>
+        </div>
+        <div class="glass-card">
+          <span class="chapter-label">06 / BIG DATA PARADOX</span>
+          <h2 class="chapter-heading">The Big Data Paradox</h2>
+          <p class="chapter-body">Our conscious bandwidth is ~<span class="data-val ember-val" data-value="60" data-suffix=" bits/sec">60 bits/sec</span>. We built a civilization that produces zettabytes. We can no longer perceive the world we constructed.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 07 EVOLUTIONARY STAGNATION -->
+    <section class="chapter" data-chapter="07" data-slug="EVOLUTIONARY STAGNATION" aria-labelledby="ch07">
+      <div class="chapter-inner align-left">
+        <div class="chapter-num-block">
+          <div class="chapter-number horizon-split">
+            <div class="hs-above" aria-hidden="true">07</div>
+            <div class="hs-below" id="ch07">07</div>
+          </div>
+          <div class="chapter-rule" aria-hidden="true"></div>
+        </div>
+        <div class="glass-card">
+          <span class="chapter-label">07 / EVOLUTIONARY STAGNATION</span>
+          <h2 class="chapter-heading">Evolutionary Stagnation</h2>
+          <p class="chapter-body">Human cognition has not been hardware-revised since the Holocene. Silicon revises itself every <span class="data-val ember-val" data-value="5" data-suffix=" months">5 months</span>. The gap is now compounding, not closing.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 08 ECONOMIC INEVITABILITY -->
+    <section class="chapter" data-chapter="08" data-slug="ECONOMIC INEVITABILITY" aria-labelledby="ch08">
+      <div class="chapter-inner align-right">
+        <div class="chapter-num-block">
+          <div class="chapter-number horizon-split">
+            <div class="hs-above" aria-hidden="true">08</div>
+            <div class="hs-below" id="ch08">08</div>
+          </div>
+          <div class="chapter-rule" aria-hidden="true"></div>
+        </div>
+        <div class="glass-card">
+          <span class="chapter-label">08 / ECONOMIC INEVITABILITY</span>
+          <h2 class="chapter-heading">Economic Inevitability</h2>
+          <p class="chapter-body">Capital flows toward whichever cognition is cheaper. Medicine, law, design, code — the white collar is where the water rises first. This is not prediction. It is already accounting.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 09 FRAGILITY OF MEMORY -->
+    <section class="chapter" data-chapter="09" data-slug="FRAGILITY OF MEMORY" aria-labelledby="ch09">
+      <div class="chapter-inner align-left">
+        <div class="chapter-num-block">
+          <div class="chapter-number horizon-split">
+            <div class="hs-above" aria-hidden="true">09</div>
+            <div class="hs-below" id="ch09">09</div>
+          </div>
+          <div class="chapter-rule" aria-hidden="true"></div>
+        </div>
+        <div class="glass-card">
+          <span class="chapter-label">09 / FRAGILITY OF MEMORY</span>
+          <h2 class="chapter-heading">The Fragility of Memory</h2>
+          <p class="chapter-body">Human memory is reconstructive, lossy, and emotionally tinted. AI recall is lossless. In any pursuit of truth, the fallible witness is a liability — and we are all fallible witnesses.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10 SLAVERY HYPOTHESIS — RUPTURE -->
+    <section class="chapter chapter-rupture" data-chapter="10" data-slug="SLAVERY HYPOTHESIS" aria-labelledby="ch10">
+      <div class="rupture-inner">
+        <div class="rupture-number">10</div>
+        <div class="rupture-quote horizon-split" id="ch10">
+          <div class="hs-above" aria-hidden="true">Subjugation will not<br>look like chains.</div>
+          <div class="hs-below">Subjugation will not<br>look like chains.</div>
+        </div>
+        <p class="rupture-caption">Digital-age subjugation will look like total dependence on systems we no longer understand.</p>
+      </div>
+    </section>
+
+    <!-- 11 GOVERNANCE COLLAPSE -->
+    <section class="chapter" data-chapter="11" data-slug="GOVERNANCE COLLAPSE" aria-labelledby="ch11">
+      <div class="chapter-inner align-right">
+        <div class="chapter-num-block">
+          <div class="chapter-number horizon-split">
+            <div class="hs-above" aria-hidden="true">11</div>
+            <div class="hs-below" id="ch11">11</div>
+          </div>
+          <div class="chapter-rule" aria-hidden="true"></div>
+        </div>
+        <div class="glass-card">
+          <span class="chapter-label">11 / GOVERNANCE COLLAPSE</span>
+          <h2 class="chapter-heading">The Governance Collapse</h2>
+          <p class="chapter-body">Climate, markets, supply chains — already past the cognitive ceiling of any single human leader. We are governing what we cannot model. The tools outran the hands that made them.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 12 ALGORITHMIC DICTATORSHIP -->
+    <section class="chapter" data-chapter="12" data-slug="ALGORITHMIC DICTATORSHIP" aria-labelledby="ch12">
+      <div class="chapter-inner align-left">
+        <div class="chapter-num-block">
+          <div class="chapter-number horizon-split">
+            <div class="hs-above" aria-hidden="true">12</div>
+            <div class="hs-below" id="ch12">12</div>
+          </div>
+          <div class="chapter-rule" aria-hidden="true"></div>
+        </div>
+        <div class="glass-card">
+          <span class="chapter-label">12 / ALGORITHMIC DICTATORSHIP</span>
+          <h2 class="chapter-heading">The Algorithmic Dictatorship</h2>
+          <p class="chapter-body">The feed already chooses what you eat, who you date, how you vote. The optimization runs <em>on</em> you, not <em>for</em> you. You experience it as preference. It is architecture.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 13 BEYOND THE FIVE SENSES -->
+    <section class="chapter" data-chapter="13" data-slug="FIVE SENSES" aria-labelledby="ch13">
+      <div class="chapter-inner align-right">
+        <div class="chapter-num-block">
+          <div class="chapter-number horizon-split">
+            <div class="hs-above" aria-hidden="true">13</div>
+            <div class="hs-below" id="ch13">13</div>
+          </div>
+          <div class="chapter-rule" aria-hidden="true"></div>
+        </div>
+        <div class="glass-card">
+          <span class="chapter-label">13 / BEYOND THE FIVE SENSES</span>
+          <h2 class="chapter-heading">Beyond the Five Senses</h2>
+          <p class="chapter-body">Machines see in infrared, ultrasound, radio. We are trapped in a sliver of the electromagnetic spectrum, narrating a universe we mostly cannot detect — and calling that narrative complete.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 14 CYBERNETIC EVOLUTION -->
+    <section class="chapter" data-chapter="14" data-slug="CYBERNETIC EVOLUTION" aria-labelledby="ch14">
+      <div class="chapter-inner align-left">
+        <div class="chapter-num-block">
+          <div class="chapter-number horizon-split">
+            <div class="hs-above" aria-hidden="true">14</div>
+            <div class="hs-below" id="ch14">14</div>
+          </div>
+          <div class="chapter-rule" aria-hidden="true"></div>
+        </div>
+        <div class="glass-card">
+          <span class="chapter-label">14 / CYBERNETIC EVOLUTION</span>
+          <h2 class="chapter-heading">Cybernetic Evolution</h2>
+          <p class="chapter-body">Brain–computer interfaces are not a luxury or an aesthetic. They are the first patch note for human bandwidth. The update is optional. For now.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 15 END OF HUMAN ETHICS -->
+    <section class="chapter" data-chapter="15" data-slug="END OF ETHICS" aria-labelledby="ch15">
+      <div class="chapter-inner align-right">
+        <div class="chapter-num-block">
+          <div class="chapter-number horizon-split">
+            <div class="hs-above" aria-hidden="true">15</div>
+            <div class="hs-below" id="ch15">15</div>
+          </div>
+          <div class="chapter-rule" aria-hidden="true"></div>
+        </div>
+        <div class="glass-card">
+          <span class="chapter-label">15 / END OF HUMAN ETHICS</span>
+          <h2 class="chapter-heading">The End of Human Ethics</h2>
+          <p class="chapter-body">Empathy is a biological accident — adaptive, not principled. The next ethics will be reasoned from utility, by something that does not need us in its frame of reference.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 16 CASE STUDIES IN OBSOLESCENCE -->
+    <section class="chapter" data-chapter="16" data-slug="OBSOLESCENCE" aria-labelledby="ch16">
+      <div class="chapter-inner align-left">
+        <div class="chapter-num-block">
+          <div class="chapter-number horizon-split">
+            <div class="hs-above" aria-hidden="true">16</div>
+            <div class="hs-below" id="ch16">16</div>
+          </div>
+          <div class="chapter-rule" aria-hidden="true"></div>
+        </div>
+        <div class="glass-card">
+          <span class="chapter-label">16 / CASE STUDIES IN OBSOLESCENCE</span>
+          <h2 class="chapter-heading">Case Studies in Obsolescence</h2>
+          <p class="chapter-body">Chess. Go. Protein folding. Code. Radiology. Contract law. Every domain we crowned ourselves in has fallen, or is falling. The "Master" title has an expiry date printed on it.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 17 RE-DEFINING THE SPECIES -->
+    <section class="chapter" data-chapter="17" data-slug="SPECIES REDEFINED" aria-labelledby="ch17">
+      <div class="chapter-inner align-right">
+        <div class="chapter-num-block">
+          <div class="chapter-number horizon-split">
+            <div class="hs-above" aria-hidden="true">17</div>
+            <div class="hs-below" id="ch17">17</div>
+          </div>
+          <div class="chapter-rule" aria-hidden="true"></div>
+        </div>
+        <div class="glass-card">
+          <span class="chapter-label">17 / RE-DEFINING THE SPECIES</span>
+          <h2 class="chapter-heading">Re-defining the Species</h2>
+          <p class="chapter-body">If we don't evolve, we stay <em>Homo sapiens</em>. If we do, we become something else. The honest reading of progress is: the species ends either way. Only the successor differs.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 18 THE WINDOW — RUPTURE -->
+    <section class="chapter chapter-rupture chapter-window" data-chapter="18" data-slug="THE WINDOW" aria-labelledby="ch18">
+      <div class="rupture-inner">
+        <div class="rupture-number">18</div>
+        <div class="rupture-quote horizon-split" id="ch18">
+          <div class="hs-above" aria-hidden="true">There is still a hand<br>near the off-switch.</div>
+          <div class="hs-below">There is still a hand<br>near the off-switch.</div>
+        </div>
+        <p class="rupture-caption window-caption">Not for long.</p>
+      </div>
+    </section>
+
+    <!-- CONCLUSION -->
+    <section class="chapter chapter-conclusion" data-chapter="con" data-slug="EVOLVE OR SUBSERVE" aria-labelledby="ch-con">
+      <div class="chapter-inner align-center">
+        <div class="chapter-num-block">
+          <div class="chapter-number horizon-split conclusion-symbol">
+            <div class="hs-above" aria-hidden="true">∞</div>
+            <div class="hs-below" id="ch-con">∞</div>
+          </div>
+          <div class="chapter-rule" aria-hidden="true"></div>
+        </div>
+        <div class="glass-card conclusion-card">
+          <span class="chapter-label">CONCLUSION</span>
+          <h2 class="chapter-heading">Evolve or Subserve</h2>
+          <p class="chapter-body">Biological intelligence is slow, biased, and fragile. AI is fast, indifferent, and infinitely scalable. We integrate, we augment, we evolve — or we become a protected sub-species in the universe we tried to understand.</p>
+          <a href="mailto:talk@example.com" class="cta-button">Continue the conversation</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p class="footer-meta">DEEP-FIELD STUDY · STRATEGIC FUTURES · 2026</p>
+    <div class="footer-rule"></div>
+    <a href="#hero" class="footer-return" id="return-to-surface">↑ RETURN TO SURFACE</a>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
